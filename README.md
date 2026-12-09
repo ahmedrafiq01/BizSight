@@ -12,4 +12,15 @@ BizSight is a business intelligence and analytics platform designed to help busi
 6. [Setup](#setup)
 7. [Approach](#approach)
 8. [Project Status](#project-status)
-9. [Credits](#credits)
+9. [Credits](#credits) 
+## Business Understanding
+
+### Problem Statement
+Businesses generate large amounts of data but often struggle to convert it into meaningful information.
+
+### Project Objectives
+- Analyze business data.
+- Identify important trends and patterns.
+- Monitor business performance.
+- Present insights through visualizations.
+- Support better data-driven decisions.
