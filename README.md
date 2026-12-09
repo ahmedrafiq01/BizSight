@@ -66,3 +66,18 @@ The following technologies will be used in the development of BizSight:
 - Matplotlib / Seaborn – Data visualization.
 - Power BI – Business intelligence dashboards.
 - Git and GitHub – Version control and project documentation.
+## Setup
+
+Follow these steps to run the BizSight project:
+
+### Prerequisites
+- Python 3.x
+- SQL database
+- Visual Studio Code
+
+### Installation
+1. Clone the repository.
+2. Open the project folder in Visual Studio Code.
+3. Install the required Python libraries.
+4. Configure the database connection.
+5. Run the application.
