@@ -94,4 +94,18 @@ The BizSight project will follow these development phases:
 7. Data Visualization
 8. Dashboard Development
 9. Testing and Evaluation
-10. Final Documentation
+10. Final Documentation 
+## Project Status
+
+*Status:* In Development
+
+BizSight is currently under development. The project is progressing through data collection, analysis, database integration, and dashboard development.
+## Credits
+
+Developed by: Ahmed Rafique
+
+Project: BizSight – Business Intelligence and Analytics Platform
+
+Degree: BS Computer Science
+
+University: University of Sargodha
