@@ -2,7 +2,8 @@
 
 ## Project Overview
 
-BizSight is a business intelligence and analytics platform designed to help businesses understand their data, monitor performance, identify trends, and make better data-driven decisions.    ## Table of Contents
+BizSight is a business intelligence and analytics platform designed to help businesses understand their data, monitor performance, identify trends, and make better data-driven decisions.
+## Table of Contents
 
 1. [Project Overview](#project-overview)
 2. [Business Understanding](#business-understanding)
@@ -24,3 +25,17 @@ Businesses generate large amounts of data but often struggle to convert it into 
 - Monitor business performance.
 - Present insights through visualizations.
 - Support better data-driven decisions.
+## Data Understanding
+
+This section describes the dataset used in BizSight and the process of understanding and preparing the data for analysis.
+
+### Data Description
+- Dataset source: To be specified.
+- Data format: To be specified.
+- Key columns: To be specified.
+
+### Data Preparation
+- Inspect the dataset.
+- Check for missing values.
+- Identify duplicate records.
+- Prepare data for analysis.
