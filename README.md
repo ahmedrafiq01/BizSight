@@ -81,3 +81,17 @@ Follow these steps to run the BizSight project:
 3. Install the required Python libraries.
 4. Configure the database connection.
 5. Run the application.
+## Approach
+
+The BizSight project will follow these development phases:
+
+1. Business Problem Identification
+2. Data Collection
+3. Data Understanding
+4. Data Cleaning and Preparation
+5. Exploratory Data Analysis (EDA)
+6. Database Design and SQL Queries
+7. Data Visualization
+8. Dashboard Development
+9. Testing and Evaluation
+10. Final Documentation
